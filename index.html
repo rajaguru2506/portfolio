@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- IMPORTANT: file name match panniten -->
+  <link rel="stylesheet" href="Style.css" />
+  <title>Rajaguru | Portfolio</title>
+</head>
+
+<body>
+  <header>
+    <a href="#home" class="logo">Rajaguru.B</a>
+
+    <!-- Mobile menu (CSS-only toggle) -->
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="menu-btn" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="home" id="home">
+    <div class="home-img">
+      <img src="main.jpeg" alt="Rajaguru portrait" />
+    </div>
+
+    <div class="home-content">
+      <h1>Hi, It's <span>Rajaguru.B</span></h1>
+      <h3 class="typing-text">I'm a <span></span></h3>
+
+      <p>
+        I’m a <b>Computer Science student</b> focused on building clean, responsive, and modern web experiences.
+        I enjoy solving problems and turning ideas into real projects.
+      </p>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/rajaguru-b-250429s/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/rajaguru2506" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+
+      <div class="cta-row">
+        <a href="#contact" class="btn">Hire me</a>
+        <a href="#" class="btn btn-ghost">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-wrap">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Java</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">Git</div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-content">
+          <h3>Bachelor of Engineering in Computer Science</h3>
+          <p class="muted">2023-2027 • Panimalar Engineering College</p>
+          <p>Relevant focus: Web development, programming, and problem solving.</p>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-content">
+          <h3>Higher Secondary</h3>
+          <p class="muted">2021-2022 • SRV Boys HR.SEC.SCHOOL</p>
+          <p>Core subjects with strong foundation in Math & Biology  .</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section alt" id="experience">
+    <h2 class="heading">My <span>Experience</span></h2>
+
+    <div class="grid">
+      <div class="card">
+        <i class="fa-solid fa-briefcase card-icon"></i>
+        <h3>Project - Heart Rate Monitoring</h3>
+        <p class="muted">09/2025 – 11/2025</p>
+        <p>Build in IOT, improved UI, and worked on real-world features.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-diagram-project card-icon"></i>
+        <h3>Personal Projects - Smart Power</h3>
+        <p class="muted">Ongoing</p>
+        <p> improved UI, and worked on real-world features.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-award card-icon"></i>
+        <h3>Achievements</h3>
+        <p class="muted">Ui path Academy</p>
+        <p>Courses / certifications / Assesment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact-box">
+      <div class="contact-info">
+        <h3>Let’s build something!</h3>
+        <p class="muted">Send me a message and I’ll get back soon.</p>
+
+        <div class="contact-row">
+          <i class="fa-solid fa-envelope"></i>
+          <span>brguru55555@gmail.com</span>
+        </div>
+        <div class="contact-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Tirunelveli, India</span>
+        </div>
+      </div>
+
+      <!-- HTML-only form (no backend). Later JS/backend add pannalam -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Rajaguru. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
